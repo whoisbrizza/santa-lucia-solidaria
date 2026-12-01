@@ -26,4 +26,9 @@ public String gerenciarSolicitacoes() {
     return "gerenciar-solicitacoes";
 }
 
+    @GetMapping("/criar-conta")
+public String criarConta() {
+    return "criar-conta";
+}
+
 }
