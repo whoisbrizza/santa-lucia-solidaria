@@ -224,3 +224,31 @@ footer {
         gap: 12px;
     }
 }
+
+/* Ajuste de acessibilidade: melhoria da legibilidade */
+
+body {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+label {
+    font-size: 18px;
+}
+
+input,
+select,
+textarea {
+    font-size: 18px;
+    min-height: 48px;
+}
+
+button,
+.button {
+    font-size: 18px;
+    min-height: 48px;
+}
+
+p {
+    line-height: 1.6;
+}
